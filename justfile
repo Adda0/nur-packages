@@ -86,3 +86,8 @@ alias fu := flake-update
 # Update flake inputs (all, or the ones named).
 flake-update *ARGS:
   nix flake update {{ARGS}}
+
+alias n := notify
+# Ask the NUR index to re-fetch this repository now instead of waiting for its periodic poll.
+notify:
+  curl --request POST https://nur-update.nix-community.org/update?repo=adda
