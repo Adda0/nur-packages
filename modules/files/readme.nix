@@ -96,7 +96,7 @@ in
         - `just update [attribute]`: bump one package, or every package when none is named, with `nix-update`
           and the per-package flags it needs; every changed package becomes its own commit,
           `<name>: <old> -> <new>` (through `jj` in a jj checkout, `git` otherwise), and failures are listed at
-          the end. CI runs it weekly for `jjfx`, `pinepods`, `pinepods-firewood`, `rimstack`,
+          the end. CI runs it weekly for `feluda`, `jjfx`, `pinepods`, `pinepods-firewood`, `rimstack`,
           `rmrfrs`, `workshop-walker` and `zonetimeline-tui` and opens PRs; it needs an
           `UPDATE_TOKEN` secret (a PAT or GitHub App token with `contents` and
           `pull-requests` write), since PRs opened with `GITHUB_TOKEN` do not trigger the build

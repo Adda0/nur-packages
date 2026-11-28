@@ -7,10 +7,10 @@ Use `just generate` to regenerate it.
 
 Adda's [NUR](https://github.com/nix-community/NUR) repository (`nur.repos.adda`).
 
-## Packages (10)
+## Packages (11)
 
 - **`ai-memory`**
-  - version: 3.4.4
+  - version: 3.6.4
   - description: Long-term memory for AI coding agents
   - homepage: <https://aimemory.sh>
   - license: MIT
@@ -24,6 +24,14 @@ Adda's [NUR](https://github.com/nix-community/NUR) repository (`nur.repos.adda`)
   - maintainers: `adda` ([@adda0](https://github.com/adda0))
   - main program: `atuin-desktop`
   - source: [pkgs/atuin-desktop/package.nix](pkgs/atuin-desktop/package.nix)
+- **`feluda`**
+  - version: 1.18.0
+  - description: Detect license usage restrictions in your project
+  - homepage: <https://github.com/anistark/feluda>
+  - license: MIT
+  - maintainers: `adda` ([@adda0](https://github.com/adda0))
+  - main program: `feluda`
+  - source: [pkgs/feluda/package.nix](pkgs/feluda/package.nix)
 - **`jjfx`**
   - version: 0.56.0
   - description: A terminal UI for working with Jujutsu (jj) workspaces and the coding agents editing them
@@ -48,7 +56,7 @@ Adda's [NUR](https://github.com/nix-community/NUR) repository (`nur.repos.adda`)
   - main program: `pinepods_firewood`
   - source: [pkgs/pinepods-firewood/package.nix](pkgs/pinepods-firewood/package.nix)
 - **`rimstack`**
-  - version: 1.1.0-unstable-2026-11-07
+  - version: 1.1.0-unstable-2026-11-17
   - description: Fast RimWorld mod manager
   - homepage: <https://github.com/TheForgotten69/RimStack>
   - license: GPL-3.0-or-later
@@ -63,7 +71,7 @@ Adda's [NUR](https://github.com/nix-community/NUR) repository (`nur.repos.adda`)
   - main program: `rmrfrs`
   - source: [pkgs/rmrfrs/package.nix](pkgs/rmrfrs/package.nix)
 - **`telescope`**
-  - version: 5.0.5
+  - version: 5.2.0
   - description: Use an Android phone's cameras as a webcam
   - homepage: <https://github.com/LunarKittyy/Telescope>
   - license: AGPL-3.0-only
@@ -120,7 +128,7 @@ are forwarded.
 - `just update [attribute]`: bump one package, or every package when none is named, with `nix-update`
   and the per-package flags it needs; every changed package becomes its own commit,
   `<name>: <old> -> <new>` (through `jj` in a jj checkout, `git` otherwise), and failures are listed at
-  the end. CI runs it weekly for `jjfx`, `pinepods`, `pinepods-firewood`, `rimstack`,
+  the end. CI runs it weekly for `feluda`, `jjfx`, `pinepods`, `pinepods-firewood`, `rimstack`,
   `rmrfrs`, `workshop-walker` and `zonetimeline-tui` and opens PRs; it needs an
   `UPDATE_TOKEN` secret (a PAT or GitHub App token with `contents` and
   `pull-requests` write), since PRs opened with `GITHUB_TOKEN` do not trigger the build
