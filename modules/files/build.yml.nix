@@ -45,7 +45,7 @@
         on:
           pull_request:
           push:
-            branches: [main]
+            branches: [master]
           schedule:
             # Weekly probe of the moving nixos-unstable tree used by the NUR evaluation.
             - cron: "37 4 * * 1"
