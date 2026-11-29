@@ -46,7 +46,7 @@
             runs-on: ubuntu-latest
             steps:
               - uses: actions/checkout@v7
-              - uses: cachix/install-nix-action@v31
+              - uses: cachix/install-nix-action@v32
                 with:
                   nix_path: nixpkgs=https://github.com/NixOS/nixpkgs/archive/refs/heads/nixos-unstable.tar.gz
                   extra_nix_config: |
@@ -71,7 +71,7 @@
             runs-on: ubuntu-latest
             steps:
               - uses: actions/checkout@v7
-              - uses: cachix/install-nix-action@v31
+              - uses: cachix/install-nix-action@v32
                 with:
                   extra_nix_config: |
                     access-tokens = github.com=''${{ secrets.GITHUB_TOKEN }}
@@ -90,7 +90,7 @@
                 package:${matrixItems}
             steps:
               - uses: actions/checkout@v7
-              - uses: cachix/install-nix-action@v31
+              - uses: cachix/install-nix-action@v32
                 with:
                   extra_nix_config: |
                     access-tokens = github.com=''${{ secrets.GITHUB_TOKEN }}
