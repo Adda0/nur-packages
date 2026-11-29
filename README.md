@@ -122,7 +122,8 @@ are forwarded.
 - `just fmt`: format.
 - `just check`: formatting, generated files up to date, and building every package.
 - `just generate`: regenerate `README.md`, `.envrc`, `flake.nix` and
-  `.github/workflows/build.yml` (from `modules/`).
+  `.github/workflows/build.yml` (from `modules/`; its action pins from
+  `.github/actions/pins/action.yml`, which Dependabot bumps).
 - `just build <attribute>`: build one package. The Build workflow does the same per package, as a
   matrix of jobs generated from the flake's packages, so no single long build serializes the rest.
 - `just update [attribute]`: bump one package, or every package when none is named, with `nix-update`
