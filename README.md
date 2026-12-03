@@ -10,7 +10,7 @@ Adda's [NUR](https://github.com/nix-community/NUR) repository (`nur.repos.adda`)
 ## Packages (11)
 
 - **`ai-memory`**
-  - version: 3.6.4
+  - version: 3.7.0
   - description: Long-term memory for AI coding agents
   - homepage: <https://aimemory.sh>
   - license: MIT
@@ -71,7 +71,7 @@ Adda's [NUR](https://github.com/nix-community/NUR) repository (`nur.repos.adda`)
   - main program: `rmrfrs`
   - source: [pkgs/rmrfrs/package.nix](pkgs/rmrfrs/package.nix)
 - **`telescope`**
-  - version: 5.2.0
+  - version: 5.2.1
   - description: Use an Android phone's cameras as a webcam
   - homepage: <https://github.com/LunarKittyy/Telescope>
   - license: AGPL-3.0-only
